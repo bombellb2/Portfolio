@@ -75,11 +75,14 @@ function App() {
             {/*Contact section*/}
         <section id='contact' className='contact-section'>
             <h2>Contact Me</h2>
-            <p>Email: <a href='mailto:bombellb2@gmil.com'>bombellb2@gmil.com</a></p>:
+            <p>Email: <a href='mailto:bombellb2@gmil.com'>bombellb2@gmil.com</a></p>
         </section>
 
           {/*Footer section*/}
 
+            <footer className='footer'>
+                <p>&copy; 2024 {name}. All rights reserved.</p>
+            </footer>
 
       </div>
   )
