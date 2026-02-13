@@ -34,8 +34,6 @@ function App() {
             description: "A mobile app build using React Native and Firebase 6",
             link: "#"
         }
-
-
     ]
 
     return (
@@ -83,7 +81,6 @@ function App() {
             <footer className='footer'>
                 <p>&copy; 2024 {name}. All rights reserved.</p>
             </footer>
-
         </div>
     )
 }
