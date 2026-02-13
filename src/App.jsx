@@ -71,8 +71,19 @@ function App() {
                   ))}
               </div>
           </section>
+
+            {/*Contact section*/}
+        <section id='contact' className='contact-section'>
+            <h2>Contact Me</h2>
+            <p>Email: <a href='mailto:bombellb2@gmil.com'>bombellb2@gmil.com</a></p>:
+        </section>
+
+          {/*Footer section*/}
+
+
       </div>
   )
 }
 
 export default App
+
