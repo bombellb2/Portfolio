@@ -30,6 +30,36 @@ function App() {
             link: "#"
         },
         {
+            title: "Project 5",
+            description: "A mobile app build using React Native and Firebase 5",
+            link: "#"
+        },
+        {
+            title: "Project 5",
+            description: "A mobile app build using React Native and Firebase 5",
+            link: "#"
+        },
+        {
+            title: "Project 5",
+            description: "A mobile app build using React Native and Firebase 5",
+            link: "#"
+        },
+        {
+            title: "Project 5",
+            description: "A mobile app build using React Native and Firebase 5",
+            link: "#"
+        },
+        {
+            title: "Project 5",
+            description: "A mobile app build using React Native and Firebase 5",
+            link: "#"
+        },
+        {
+            title: "Project 5",
+            description: "A mobile app build using React Native and Firebase 5",
+            link: "#"
+        },
+        {
             title: "Project 6",
             description: "A mobile app build using React Native and Firebase 6",
             link: "#"
