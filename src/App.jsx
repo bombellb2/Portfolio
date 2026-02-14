@@ -50,7 +50,7 @@ function App() {
                 </nav>
             </header>
             {/*About section*/}
-            <section id='about'>
+            <section id='about' className='about-section'>
                 <h2>About Me</h2>
                 <p>Hello! I am {name}, a passionate {proffesion}. Love building web appication that solves real user
                     problems.</p>
@@ -58,13 +58,13 @@ function App() {
             {/*Project section*/}
             <section id="projects" className='projects-section'>
                 <h2>Projects</h2>
-                <div className='project-list'>
+                <div className='projects-list'>
                     {projects.map((project, index) => (
 
                         <div key={index} className='project-item'>
                             <h3>{project.title}</h3>
                             <h3>{project.description}</h3>
-                            <a href={project.link}>View Project</a>
+                            <a href={project.link} target='_blank' rel = 'noopener noreferer'>View Project</a>
                         </div>
                     ))}
                 </div>
