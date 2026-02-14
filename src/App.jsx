@@ -83,7 +83,7 @@ function App() {
             <section id='about' className='about-section'>
                 <h2>About Me</h2>
                 <p>Hello! I am {name}, a passionate {proffesion}. Love building web appication that solves real user
-                    problems.</p>
+                    problems. I have beautiful wife Zofia, and daughter Wiktoria:)</p>
             </section>
             {/*Project section*/}
             <section id="projects" className='projects-section'>
@@ -103,7 +103,7 @@ function App() {
             {/*Contact section*/}
             <section id='contact' className='contact-section'>
                 <h2>Contact Me</h2>
-                <p>Email: <a href='mailto:bombellb2@gmil.com'>bombellb2@gmil.com</a></p>
+                <p>Email: <a href='mailto:bombellb2@gmil.com'>bombellb2@gmail.com</a></p>
             </section>
 
             {/*Footer section*/}
