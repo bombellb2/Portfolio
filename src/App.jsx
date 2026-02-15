@@ -6,11 +6,11 @@ import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 
 function App() {
-    //const name = "Bartlomiej Ozga";
+    const name = "Bartlomiej Ozga";
     return (
         <div className="App">
             <Header/>
-            <About  name = "Bartlomiej Ozga"/>
+            <About  name ={name}/>
             <ProjectList/>
             <Contact/>
             <Footer/>
