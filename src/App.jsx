@@ -8,15 +8,10 @@ import Footer from "./components/Footer.jsx";
 function App() {
     return (
         <div className="App">
-            {/*Header section*/}
             <Header/>
-            {/*About section*/}
             <About/>
-            {/*Project section*/}
             <ProjectList/>
-            {/*Contact section*/}
             <Contact/>
-            {/*Footer section*/}
             <Footer/>
         </div>
     )
