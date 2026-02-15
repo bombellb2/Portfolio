@@ -1,8 +1,10 @@
 import './App.css'
+import Header from "./components/Header.jsx";
 
 function App() {
-    const name = "Bartlomiej Ozga";
     const proffesion = "Full stack developer";
+    const name = "Bartlomiej Ozga";
+    //const proffesion = "Full stack developer";
     const projects = [
         {
             title: "Project 1",
@@ -70,15 +72,7 @@ function App() {
 
         <div className="App">
             {/*Header section*/}
-            <header className="header">
-                <h1>{name}</h1>
-                <p>{proffesion}</p>
-                <nav>
-                    <a href='#about'>About</a>
-                    <a href='#projects'>Projects</a>
-                    <a href='#contact'>Contact</a>
-                </nav>
-            </header>
+            <Header/>
             {/*About section*/}
             <section id='about' className='about-section'>
                 <h2>About Me</h2>
